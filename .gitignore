@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+*.pyth
+*.pkl
+*.log
+.env
+
+# Datos y salidas pesadas
+data/
+outputs/
+tensorboard/
+checkpoints/
+affordances/output/
+generate_embeddings/output/
+error_log.txt
+
+# Secretos (NO subir nunca)
+affordances/credenciales.json
+affordances/.env
+
+# Repos de terceros sin modificar (clonar aparte, ver README)
+vision/
+MECCANO/
+
+# Artefactos del fork de PySlowFast (solo se versiona el código fuente + lo propio del TFG)
+slowfast/build/
+slowfast/detectron2_repo/
+slowfast/demo/
+slowfast/*.egg-info/
+slowfast/checkpoints/
