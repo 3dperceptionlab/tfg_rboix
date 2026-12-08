@@ -5,9 +5,9 @@ Reconocimiento de acciones en el dataset **MECCANO** fusionando embeddings de **
 ## Requisitos previos
 
 - **Dataset MECCANO** montado en `/datasets` (anotaciones de objetos activos, CSVs de acciones y frames de objetos activos).
-- **Checkpoint de SlowFast** `SLOWFAST_8x8_R50_RGB_MECCANO.pyth`: descargar del repositorio oficial de MECCANO y deja en `src/`. Se usa para extraer los embeddings de vídeo.
+- **Checkpoint de SlowFast** `SLOWFAST_8x8_R50_RGB_MECCANO.pyth`: descárgalo del repositorio oficial de MECCANO y déjalo en `src/`. Se usa para extraer los embeddings de vídeo.
 - **Embeddings de vídeo** en `outputs/prueba_videos_val/embeddings_by_video/` — paso previo con SlowFast (`slowfast/tools/extract_meccano_features.py`); el orquestador los da por hechos.
-- **Clave de Gemini**
+- **Clave de la API de Gemini** (solo para generar affordances).
 
 ## Entrar a Docker
 
@@ -40,3 +40,7 @@ bash scripts/run_single_seed_fusion_experiments.sh
 ```
 
 > En ambos casos hace falta `RUN_EMBEDDINGS=1 RUN_FUSE=1`: los embeddings con y sin affordances son distintos.
+
+## Autor
+
+Raúl Boix Aldeguer — Trabajo de Fin de Grado (3D Perception Lab).
